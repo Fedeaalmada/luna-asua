@@ -3,11 +3,11 @@ const CONFIG = {
   direccion: "Cjal. C. Bossi 504, Alta Gracia, Córdoba",
   telefono: "03547465714",
   whatsapp: "5493547465714",
-
+ 
   alias: "LUNA.ASUA.MP",
   cbu: "0000000000000000000000",
   montoSena: 2000,
-
+ 
   deportes: [
     {
       id: "padel",
@@ -25,16 +25,16 @@ const CONFIG = {
       descripcion: "Césped sintético de última generación",
       precio: 112000,
       caracteristicas: ["Iluminación incluida", "Pelotas disponibles", "Césped sintético"],
-      canchas: ["Cancha 1", "Cancha 2"]
+      canchas: ["Cancha 1", "Cancha 2", "Cancha 3"]
     }
   ],
-
+ 
   horarios: [
     "08:00","09:00","10:00","11:00","12:00","13:00",
     "14:00","15:00","16:00","17:00","18:00","19:00",
     "20:00","21:00","22:00","23:00"
   ],
-
+ 
   amenities: [
     { emoji: "🎾", titulo: "Canchas de Pádel", descripcion: "Blindex y césped sintético" },
     { emoji: "⚽", titulo: "Canchas de Fútbol", descripcion: "Césped sintético de última generación" },
@@ -43,9 +43,10 @@ const CONFIG = {
     { emoji: "🍻", titulo: "Tercer Tiempo", descripcion: "Espacios para quedarse después del partido" },
     { emoji: "🕐", titulo: "Abierto todos los días", descripcion: "De 08:00 a 01:00 am" }
   ],
-
-  mapsUrl: "https://maps.app.goo.gl/wzFxwqLCJkePP8dd9",
+ 
+  mapsUrl: "https://www.google.com/maps/place/Luna+-+Asua+Centro+Sport/@-31.6526319,-64.4248749,960m/data=!3m1!1e3!4m8!3m7!1s0x942d579588a7d0e3:0x297179f683d9a90e!8m2!3d-31.6526319!4d-64.4248749!9m1!1b1!16s%2Fg%2F11t6v9pdvb",
   instagram: "https://www.instagram.com/luna.asua.centrosport/",
-
+ 
   mensajeConfirmacion: "Hola {nombre}! 🎉 Te confirmamos tu turno en Luna Asua Centro Sport.\n\n Deporte: {deporte}\n Cancha: {cancha}\n Fecha: {fecha}\n Hora: {hora}\n\nTe esperamos!"
 };
+ 
